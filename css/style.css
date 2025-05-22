@@ -69,23 +69,26 @@ body {
 .navbar-right {
   display: flex;
   align-items: center;
+  margin-right: 2rem;
 }
 
 /* Botão "Get Started" */
 .get-started {
-  background-color: white;
+  background-color: #ffffff;
   color: #002f4b;
-  font-weight: bold;
-  border-radius: 50px;
-  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  font-size: 17px;
+  border-radius: 999px;
+  padding: 11px 20px;
   text-decoration: none;
-  transition: background-color 0.3s ease, color 0.3s ease;
-  box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
-  display: flex;
-  padding: 10px 18px;
-  justify-content: center;
+  transition: background-color 0.3sease, color 0.3sease;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
+  width: fit-content;
+  white-space: nowrap;
 }
 
 .hero-content {
@@ -108,49 +111,51 @@ body {
   font-size: 1rem;
   margin-bottom: 1.5rem;
 }
-
 .shop-now {
-  border: 1px solid #ddd;
-  color: #fdfdfd;
-  padding: 0.75rem 1rem;
-  border-radius: 20px;
-  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5rem 1rem;
+  border: 2px solid #ffffff;
+  border-radius: 50px;
+  background: linear-gradient(to right, #041c2c, #0a2a3c);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 16px;
   text-decoration: none;
   width: fit-content;
+  white-space: nowrap; 
+}
+
+.shop-now img {
+  width: 20px;
+  height: 20px;
+}
+
+.shop-now:hover {
+  background: linear-gradient(to right, #0a2a3c, #041c2c);
+  transform: scale(1.05);
 }
 
 /*abaixo sessão shop*/
 .container {
-  border: 1px solid #ddd;
-  border-radius: 8px;
   padding: 20px 40px;
   max-width: 1100px;
   margin: auto;
 }
+.shop-section {
+  padding: 40px 0;
+  font-family: 'Segoe UI', sans-serif;
+}
 
-.shop {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 24px;
-  font-weight: bold;
+.shop-title {
+  font-size: 26px;
+  margin-bottom: 10px;
   color: #000000;
 }
-
-.shop img {
-  width: 24px;
-  height: 24px;
-}
-
 hr {
   margin-top: 10px;
   margin-bottom: 20px;
-}
-
-.featured {
-  font-size: 20px;
-  font-weight: bold;
-  margin-bottom: 10px;
 }
 
 .menu-search {
@@ -161,48 +166,71 @@ hr {
   margin-bottom: 20px;
 }
 
-.menu {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  flex-grow: 1;
+.featured h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #000000;
 }
-
-.menu button {
-  padding: 6px 16px;
-  border: none;
-  background-color: transparent;
-  cursor: pointer;
-  border-radius: 6px;
-  font-weight: bold;
+.shop-box {
+  max-width: 95%;
+  margin: 40px auto 20px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  background: white;
 }
-
-.menu button.active {
-  background-color: #0c1a2f;
-  color: #fff;
-}
-
-.search-box {
-  position: relative;
+.search-box img {
+  width: 20px;
+  height: 20px;
 }
 
 .search-box input {
-  padding: 8px 30px 8px 32px;
-  border-radius: 999px;
   border: none;
-  background-color: #f1f1f1;
+  background: transparent;
+  outline: none;
   font-size: 14px;
 }
-
-.search-box img {
-  position: absolute;
-  left: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 16px;
-  height: 16px;
+.view-more-container {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
 }
 
+.view-more {
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.view-more:hover {
+  color: #000;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.menu button {
+  background: transparent;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #0a1734;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.menu button.active {
+  background: #0a1734;
+  color: white;
+}
+/*produtos*/
 .products {
   display: flex;
   gap: 20px;
