@@ -156,9 +156,10 @@ body {
 }
 
 hr {
-  margin-top: 10px;
-  margin-bottom: 20px;
+  background-color: #fff;
+  border-top: 1px solid #e0e0e0;
 }
+
 
 .menu-search {
   display: flex;
@@ -280,8 +281,7 @@ hr {
 
 /*service*/
 .section-divider {
-  border-top: 1px solid #e0e0e0;
-  padding: 2rem 0;
+  padding: 15px;
 }
 
 .container {
@@ -291,43 +291,87 @@ hr {
 }
 
 .section-title {
-  display: flex;
-  align-items: center;
-  font-size: 1.25rem;
-  font-weight: bold;
-  margin-bottom: 1rem;
+  font-size: 26px;
+  margin-bottom: 10px;
   color: #000000;
-}
-
-.section-title::before {
-  content: '🐾';
-  margin-right: 0.5rem;
+  font-weight: 400;
 }
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  grid-template-areas:
+    "grooming boarding adoption"
+    "veterinary training adoption";
+  grid-template-columns: 280px 280px 380px;
+  grid-template-rows: 280px 280px;
+  gap: 15px;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 0px;
 }
-
 .service {
   position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   overflow: hidden;
-  border-radius: 12px;
-  aspect-ratio: 1 / 1;
+}
+.service::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.2); /* sombra fraca */
+  z-index: 1;
+}
+.service-adoption::before {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+/*o título fica acima de sombra*/
+.service > * {
+  position: relative;
+  z-index: 2;
+}
+.service-text {
+  color: #FFF;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100%; /* 50px */
+}
+/*imagens serviços */
+.service-grooming {
+  background-image: url('/desafio2_petShop/imagens/service1.png');
+}
+.service-boarding {
+  background-image: url('/desafio2_petShop/imagens/service2.png');
+}
+.service-veterinary {
+  background-image: url('/desafio2_petShop/imagens/service3.png');
+}
+.service-training {
+  background-image: url('/desafio2_petShop/imagens/service4.png');
+}
+.service-adoption {
+  background-image: url('/desafio2_petShop/imagens/service5.png');
+  
 }
 
-.service img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
+.services-grid > .service:nth-child(1) { grid-area: grooming; }
+.services-grid > .service:nth-child(2) { grid-area: boarding; }
+.services-grid > .service:nth-child(3) { grid-area: adoption; }
+.services-grid > .service:nth-child(4) { grid-area: veterinary; }
+.services-grid > .service:nth-child(5) { grid-area: training; }
+
 /*about us*/
 .about-section,
 .team-section {
   padding: 3rem 2rem;
-  border-top: 1px solid #ccc;
 }
 
 .about-content {
@@ -335,6 +379,7 @@ hr {
   flex-wrap: wrap;
   gap: 2rem;
   margin-top: 1rem;
+  align-items: center;
 }
 
 .about-text {
@@ -344,23 +389,58 @@ hr {
 }
 
 .about-images {
-  flex: 1;
-  min-width: 300px;
+  position: relative;
+  display: inline-block;
+}
+
+.about-content {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1 1 55%;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.about-images {
+  flex: 1 1 40%;
+  display: flex;
   align-items: center;
+  justify-content: center;
 }
 
-.about-images .main-img {
-  width: 100%;
-  border-radius: 10px;
-  margin-bottom: 1rem;
+.image-wrapper {
+  position: relative;
+  width: fit-content;
 }
 
-.about-images .secondary-img {
-  width: 150px;
+.main-img {
+  width: 300px;
+  height: auto;
   border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
 }
+
+.secondary-img {
+  position: absolute;
+  bottom: -105px;
+  right: 182px;
+  width: 186px;
+  height: auto;
+  border-radius: 12px;
+  /* box-shadow: 0 0 8px rgba(0, 0, 0, 0.1); */
+  z-index: 2;
+  background: #ffffff;
+  padding: 11px 11px 10px;
+}
+
+
+/*seção de time */
 
 .team-grid {
   display: grid;
@@ -371,9 +451,9 @@ hr {
 }
 
 .team-member img {
-  width: 100%;
   max-width: 180px;
-  height: auto;
+  width: 280px;
+  height: 296px;
   margin-bottom: 1rem;
 }
 
