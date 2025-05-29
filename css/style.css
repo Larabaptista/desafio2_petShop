@@ -266,32 +266,105 @@ hr {
 /*produtos*/
 .products {
   display: flex;
-  justify-content: center;
   flex-wrap: wrap;
-  width: 375px;
-  height: 447px;
-  flex-direction: column;
+  gap: 20px;
   justify-content: center;
   align-items: center;
 }
 
 .product-card {
-  display: flex;
+  position: relative;
+  width: 350px;
+  height: 453px;
   border-radius: 12px;
-  padding: 10px;
-  display: flex;
-  width: 375px;
-  height: 447px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  margin-top: 40px;
+  overflow: hidden;
+  margin-top: 35px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .product-card img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
   border-radius: 10px;
+  transition: 0.3s ease;
 }
+
+/* Overlay escuro com infos */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 20px;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: opacity 0.3s ease;
+
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    .heart {
+      font-size: 1.2rem;
+      color: #ff0000;
+      cursor: pointer;
+    }
+
+    .price {
+      color: #FFF;
+      text-align: center;
+      font-family: "Formative Trial";
+      font-size: 25px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%;
+
+    }
+  }
+
+  .center {
+    h3 {
+      color: #FFF;
+      text-align: center;
+      font-size: 34px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 100%;
+      p {
+        color: #FFF;
+        text-align: center;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 100%;
+      }
+    }
+  }
+
+  .bottom {
+    display: flex;
+    justify-content: center;
+
+    .actions {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+  }
+}
+
+.product-card:hover .overlay {
+  opacity: 1;
+}
+
+
 
 .view-more {
   text-align: right;
@@ -713,13 +786,14 @@ hr {
     gap: 40px;
     align-items: flex-start;
     align-items: center;
-
+    padding-inline: 0;
   }
-    .geral-title {
-      color: #ffffff !important; 
-      fill: #ffffff;
-      margin-top: 35px;
-    }
+
+  .geral-title {
+    color: #ffffff !important;
+    fill: #ffffff;
+    margin-top: 35px;
+  }
 }
 
 
@@ -810,7 +884,7 @@ hr {
 .contact-info {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap:24px;
+  gap: 24px;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -853,10 +927,16 @@ hr {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+
+  .container {
+    display: flex;
+    justify-content: space-between;
+  }
 }
 
 .newsletter-content {
   max-width: 500px;
+  margin-left: 25px;
 }
 
 .newsletter-content p {
@@ -898,7 +978,7 @@ hr {
 }
 
 /* Rodapé */
-.footer {
+#footer {
   background: #0f172a;
   padding: 50px 20px 30px;
   color: #cbd5e1;
@@ -911,6 +991,13 @@ hr {
   justify-content: space-between;
   max-width: 1200px;
   margin: auto;
+
+  .container {
+    display: flex;
+    gap: 100px;
+    line-height: 24px;
+
+  }
 }
 
 .footer-brand h3 {
@@ -925,8 +1012,9 @@ hr {
 
 .footer-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 40px;
+  align-items: flex-start;
+  gap: 100px;
+  flex: 1 0 0;
 }
 
 .footer-links h4 {
@@ -954,7 +1042,7 @@ hr {
   text-decoration: underline;
 }
 
-.footer-bottom {
+#footer-bottom {
   max-width: 1200px;
   margin: 40px auto 0;
   display: flex;
@@ -962,6 +1050,12 @@ hr {
   justify-content: space-between;
   align-items: center;
   font-size: 14px;
+  border-top: 1px solid #fff;
+  padding-top: 25px;
+
+  .container {
+    padding: 0 0;
+  }
 }
 
 .footer-icons a {
@@ -974,7 +1068,6 @@ hr {
 .footer-icons a:hover {
   color: #fff;
 }
-
 
 #shop-section,
 #services-section {
