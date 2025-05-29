@@ -714,13 +714,12 @@ hr {
     align-items: flex-start;
     align-items: center;
 
-
+  }
     .geral-title {
       color: #ffffff !important; 
       fill: #ffffff;
       margin-top: 35px;
     }
-  }
 }
 
 
@@ -847,8 +846,8 @@ hr {
 }
 
 /* Newsletter */
-.newsletter-section {
-  background: #1e293b;
+#newsletter-section {
+  background: #0f172a;
   padding: 40px 20px;
   display: flex;
   flex-wrap: wrap;
