@@ -164,6 +164,12 @@ body {
   margin-bottom: 10px;
   color: #000000;
   font-weight: 400;
+
+  svg {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+  }
 }
 
 hr {
@@ -898,7 +904,6 @@ hr {
 
   .geral-title {
     color: #ffffff !important;
-    fill: #ffffff;
     margin-top: 35px;
   }
 }
@@ -1001,12 +1006,14 @@ hr {
 
 .contact-info h4 {
   display: flex;
-  align-items: center;
-  gap: 8px;
+  flex-direction: column;
+  justify-content: start;
+  gap: 14px;
   color: #ffffff;
   margin-bottom: 4px;
   font-size: 16px;
 }
+
 
 .contact-info p,
 .contact-info address,
@@ -1015,6 +1022,7 @@ hr {
   color: #cbd5e1;
   font-size: 14px;
   margin: 2px 0;
+  line-height: 35px;
   text-decoration: none;
 }
 
@@ -1044,6 +1052,7 @@ hr {
 .newsletter-content {
   max-width: 500px;
   margin-left: 25px;
+  line-height: 26px;
 }
 
 .newsletter-content p {
@@ -1094,6 +1103,9 @@ hr {
   background: #0f172a;
   padding: 50px 20px 30px;
   color: #cbd5e1;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
 }
 
 .footer-top {
@@ -1108,7 +1120,7 @@ hr {
     display: flex;
     gap: 100px;
     line-height: 24px;
-
+    width: 1440px;
   }
 }
 
@@ -1167,6 +1179,9 @@ hr {
 
   .container {
     padding: 0 0;
+    display: flex;
+    justify-content: space-between;
+    width: 1440px;
   }
 }
 
