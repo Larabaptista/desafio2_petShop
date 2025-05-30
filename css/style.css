@@ -516,6 +516,7 @@ body {
   #contact-section {
     padding: 0 !important;
   }
+
   #contact-section .box {
     display: flex;
     flex-direction: column-reverse;
@@ -542,11 +543,66 @@ body {
     font-size: 13px;
   }
 
- .box  .contact-info p {
+  .box .contact-info p {
     font-size: 10px;
   }
-  .box  .contact-info strong{
+
+  .box .contact-info strong {
     font-size: 10px;
+  }
+
+  /*seção footer*/
+  /*newslteer*/
+  #newsletter-section {
+    width: 350px;
+    margin-top: -40px;
+  }
+
+  #newsletter-section .newsletter-content {
+
+    width: 350px;
+    height: 58px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .newsletter-content p {
+    color: #FFF;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 45px;
+
+  }
+
+  .newsletter-content small {
+    font-size: 9px;
+    color: #CECECE;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+
+  }
+
+  .container .newsletter-form {
+    flex-wrap: wrap;
+    width: 330px;
+    margin-top: 45px;
+  }
+
+  .newsletter-form .enter-email {
+    width: 358px;
+    height: 39px;
+    margin-bottom: 10px;
+  }
+
+  .newsletter-form .submit-form {
+    width: 358px;
+    display: flex;
+    padding: 9px 125px;
+    height: 39px;
+    text-align: center;
   }
 }
 
