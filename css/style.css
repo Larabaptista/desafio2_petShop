@@ -644,6 +644,13 @@ body {
     height: 120px;
   }
 
+  /*footer bottom*/
+
+  #footer-bottom{
+    width: 359px;
+    line-height: 60px;
+  }
+}
   /*fim do mobileeeeeeeee*/
   .service {
     position: relative;
