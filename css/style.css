@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+html,
 body {
   font-family: Arial, sans-serif;
   color: white;
@@ -13,35 +14,59 @@ body {
   width: 1280px;
 }
 
-
 .hero {
   background: url('/desafio2_petShop/imagens/pet.png') no-repeat center center/cover;
   height: 100vh;
+  padding: 2rem 1rem;
   display: flex;
   flex-direction: column;
   background-color: #0c1a2f;
-  width: 100%;
   white-space: space-between;
 
   .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 2rem;
     height: 80px;
+    flex-wrap: wrap;
 
     .navbar-left {
       display: flex;
       align-items: center;
       gap: 2rem;
       margin-left: 1rem;
+      flex: 1;
+      min-width: 0;
+
+      .navbar-right {
+        display: flex;
+        align-items: center;
+        margin-right: 2rem;
+        flex: 1;
+        min-width: 0;
+      }
     }
   }
 }
 
+.desktop-menu ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
 
+.desktop-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
 
-
+.mobile-menu {
+  display: none;
+}
 
 .logo {
   display: flex;
@@ -70,11 +95,7 @@ body {
   margin: 5px;
 }
 
-.navbar-right {
-  display: flex;
-  align-items: center;
-  margin-right: 2rem;
-}
+
 
 /* Botão "Get Started" */
 .get-started {
@@ -100,7 +121,6 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-left: 4rem;
   max-width: 600px;
   margin-left: 45px;
 }
@@ -143,6 +163,150 @@ body {
   transform: scale(1.05);
 }
 
+
+@media (max-width: 390px) {
+
+  /*responsivo header*/
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: inherit;
+  }
+
+  .desktop-menu {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
+    margin-left: 95px;
+  }
+
+  .btn {
+    display: none;
+  }
+
+  .hero {
+    background: url('/desafio2_petShop/imagens/dogMobile.svg') no-repeat center center/cover;
+    width: 390px;
+    height: 609px;
+  }
+
+  .hero-content {
+    width: 313px;
+    text-align: left;
+    margin-left: 27px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .navbar-left {
+    gap: 1rem;
+  }
+
+  .shop-now {
+    margin-top: 20px;
+  }
+
+  .logo {
+    margin-left: 15px;
+  }
+
+  /*shop*/
+  #shop-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+
+  }
+
+  #shop-section .container {
+    display: flex;
+    flex-direction: column;
+    width: 390px;
+  }
+
+  .container{
+    display: flex;
+    align-items: center;
+    width: 390px;
+  }
+
+  .container hr{
+    width: 358px;
+    height: 1px;
+    background-color: #ececee;
+  }
+
+  .container .box {
+    border: none;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 358px;
+  }
+
+  .featured {
+    border: 2px solid black ;
+  }
+
+  .featured h3 {
+    border: 1px solid red;
+    color: #000;
+    font-size: 15px !important;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 100%;
+
+  }
+  .menu-search{
+    width: 358px;
+    height: 30px;
+    position: relative;
+  }
+  .menu-search .search-box{
+    display: none;
+  }
+
+  .container .products{
+    width: 358px;
+    display: flex;
+    align-items: center;
+    gap: 0;
+  }
+
+  .products .product-card{
+    width: 358px;
+    height: 426px;
+  }
+
+  .products .mobile-dpn{
+    display: none;
+  }
+  
+  .geral-title{
+    width: 358px ;
+  }
+}
+
+/*fim do mobileeeeeeeee*/
+
 /*abaixo sessão shop*/
 .container {
   padding: 20px 40px;
@@ -152,7 +316,6 @@ body {
 
 #shop-section {
   display: flex;
-  padding: 70px 80px;
   flex-direction: column;
   align-items: flex-start;
   gap: 10px;
@@ -188,11 +351,7 @@ hr {
 
 .featured h3 {
   margin: 0;
-  /* font-size: 24px; */
   color: #000000;
-  /* font-weight: 600; */
-  /* margin: 1rem; */
-  /* font-family: "Formative Trial"; */
   font-size: 35px;
   font-style: normal;
   font-weight: 600;
@@ -1194,9 +1353,4 @@ hr {
 
 .footer-icons a:hover {
   color: #fff;
-}
-
-#shop-section,
-#services-section {
-  background-color: #ffffff;
 }

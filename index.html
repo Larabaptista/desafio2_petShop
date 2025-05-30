@@ -37,7 +37,15 @@
                 fill="white" />
             </svg> Paws n’ Play
           </div>
-          <nav>
+          <nav class="mobile-menu">
+            <button class="menu-toggle" aria-label="Abrir menu">
+              <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="transparent">
+                <path d="M15 21.25H23.75M6.25 15H23.75M6.25 8.75H23.75" stroke="white" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </nav>
+          <nav class="desktop-menu">
             <ul>
               <li><a href="#">Shop <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
                     fill="none">
@@ -56,7 +64,8 @@
           </nav>
         </div>
         <div class="navbar-right">
-          <button class="get-started">Get Started</button>
+          <button class="btn get-started">Get Started</button>
+
         </div>
       </div>
       <div class="hero-content">
@@ -114,7 +123,7 @@
         16.5472C18.8206 16.5472 20.2381 18.4447 20.2381 20.637C20.2381 22.4415 18.1531 22.5 16.5001 22.5H16.4941C15.0061
         22.5 12.7853 22.5 12.7853 20.637C12.7853 18.3982 14.1803 16.5472 16.5001 16.5472Z" fill="#101828" />
         </svg> Shop</h2>
-      <hr />
+      <hr>
       <div class="box">
         <div class="menu-search">
           <div class="featured">
@@ -203,7 +212,7 @@
             </div>
           </div>
 
-          <div class="product-card">
+          <div class="product-card mobile-dpn">
             <img src="/desafio2_petShop/imagens/product3.png" alt="Dog Food" />
             <div class="overlay">
               <div class="top">
@@ -235,7 +244,7 @@
             </div>
           </div>
 
-          <div class="view-more-container">
+          <div class="view-more-container mobile-dpn">
             <a href="#" class="view-more">View more >>></a>
           </div>
         </div>
@@ -244,7 +253,7 @@
   </section>
   <!-- Seção de Serviços -->
 
-  <section id="services-section">
+  <!-- <section id="services-section">
     <section class="section-divider">
       <div class="container">
 
@@ -367,10 +376,10 @@
       </div>
       </div>
     </section>
-  </section>
+  </section>-->
   <!-- Seção About Us -->
 
-  <section id="about-section">
+  <!--<section id="about-section">
     <div class="container">
       <h2 class="geral-title"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
           fill="none">
@@ -437,10 +446,10 @@
         </div>
       </div>
     </div>
-  </section>
+  </section>-->
 
   <!-- Seção Our Team -->
-  <section id="team-section">
+  <!--<section id="team-section">
     <div class="container">
       <h2 class="geral-title"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
           fill="none">
@@ -483,9 +492,9 @@
       </div>
 
     </div>
-  </section>
+  </section>-->
   <!-- Seção Blog -->
-  <section id="blog-section">
+  <!-- <section id="blog-section">
     <div class="container">
       <h2 class="geral-title"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
           fill="none">
@@ -549,11 +558,11 @@
         </div>
       </div>
     </div>
-  </section>
+  </section>-->
 
   <!-- Seção Contato -->
 
-  <section id="contact-section">
+  <!--<section id="contact-section">
     <div class="container">
       <h2 class="geral-title"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
           fill="none">
@@ -579,7 +588,7 @@
         </svg> Get in touch</h2>
       <hr>
       <div class="box">
-        <form class="contact-form">
+        <form method="get" class="contact-form">
           <div class="input-group">
             <div>
               <label for="first-name">First name</label>
@@ -648,31 +657,29 @@
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
-  
+
 
   <!-- Rodapé --->
-  <footer id="footer">
-    <!-- Newsletter -->
-  <section id="newsletter-section">
-    <div class="container">
-      <div class="newsletter-content">
-        <p>Join our newsletter</p>
-        <small>Be the first to receive latest updates on promo, sales and offers</small>
+  <!-- <footer id="footer">
+    <section id="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <p>Join our newsletter</p>
+          <small>Be the first to receive latest updates on promo, sales and offers</small>
+        </div>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
       </div>
-      <form class="newsletter-form">
-        <input type="email" placeholder="Enter your email" required>
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
-  </section>
+    </section>
     <div class="footer-top">
       <div class="container">
         <div class="footer-brand">
-          <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-          fill="none">
-          <path d="M5.83584 4.09497C6.33084 4.09497 7.21884 4.24797 7.21884 5.46672C7.21884 6.68547 6.33984 7.15422 5.83584
+          <h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M5.83584 4.09497C6.33084 4.09497 7.21884 4.24797 7.21884 5.46672C7.21884 6.68547 6.33984 7.15422 5.83584
         7.15422C5.33184 7.15422 4.55859 6.67572 4.55859 5.46672C4.55859 4.25697 5.40834 4.09497 5.83584 4.09497ZM3.11709
         5.62497C3.61209 5.62497 4.50009 5.77722 4.50009 6.99597C4.50009 8.21472 3.62109 8.68347 3.11709 8.68347C2.61309
         8.68347 1.83984 8.20572 1.83984 6.99597C1.83984 5.78697 2.68959 5.62497 3.11709 5.62497ZM10.5001 5.46672C10.5001
@@ -691,7 +698,7 @@
         16.0312C19.5001 17.2402 20.2733 17.7187 20.7773 17.7187C21.2813 17.7187 22.1603 17.25 22.1603 16.0312ZM16.5001
         16.5472C18.8206 16.5472 20.2381 18.4447 20.2381 20.637C20.2381 22.4415 18.1531 22.5 16.5001 22.5H16.4941C15.0061
         22.5 12.7853 22.5 12.7853 20.637C12.7853 18.3982 14.1803 16.5472 16.5001 16.5472Z" fill="#ffffff" />
-        </svg>Paws n’ Play</h3>
+            </svg>Paws n’ Play</h3>
           <p>Where wagging tails and purring hearts reign supreme!</p>
         </div>
 
@@ -802,7 +809,16 @@
       </div>
     </div>
   </footer>
-  </main>
+  </main>-->
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('active');
+    });
+  </script>
+
 </body>
 
 </html>
