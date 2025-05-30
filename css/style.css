@@ -510,6 +510,44 @@ body {
     /* 24px */
   }
 
+
+  /*seção contato <3*/
+
+  #contact-section {
+    padding: 0 !important;
+  }
+  #contact-section .box {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  #contact-section .contact-form {
+    padding: 26px 20px;
+    width: 356px;
+    border: 1px solid;
+    margin-left: 0;
+  }
+
+  .input-group {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .name-input {
+    width: 150px;
+    padding: 7px 10px;
+  }
+
+  .box .contact-info h4 {
+    font-size: 13px;
+  }
+
+ .box  .contact-info p {
+    font-size: 10px;
+  }
+  .box  .contact-info strong{
+    font-size: 10px;
+  }
 }
 
 /*fim do mobileeeeeeeee*/
