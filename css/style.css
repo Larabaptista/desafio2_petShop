@@ -398,8 +398,12 @@ body {
     transition: opacity 0.3s ease;
   }
 
-  .overlay p {
-    display: none;
+  .text-info{
+    display: none !important;
+  }
+
+  .overlay  p{
+    display: block;
   }
 
   /* Mostrar overlay */
@@ -452,7 +456,6 @@ body {
   }
 
   /*about us*/
-
   #about-section .box {
     display: flex;
     justify-content: center;
