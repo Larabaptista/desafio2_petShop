@@ -37,7 +37,7 @@
                 fill="white" />
             </svg> Paws n’ Play
           </div>
-          <nav class="mobile-menu">
+          <nav class="mobile-menu" >
             <button class="menu-toggle" aria-label="Abrir menu">
               <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" fill="transparent">
                 <path d="M15 21.25H23.75M6.25 15H23.75M6.25 8.75H23.75" stroke="white" stroke-width="2"
@@ -45,7 +45,7 @@
               </svg>
             </button>
           </nav>
-          <nav class="desktop-menu">
+          <nav class="desktop-menu  menu-dpn">
             <ul>
               <li><a href="#">Shop <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"
                     fill="none">
@@ -72,7 +72,7 @@
         <h1>Pawsitively Perfect: <br>Where Every Pet's Dream Comes True!</h1>
         <p>Welcome to Paws n’ Play, the ultimate destination for pet lovers! Explore a world of tail-wagging joy and
           furry companionship with our wide range of products and services. From grooming essentials to playful toys,
-          we’re here to make every moment with your pet pawsitively perfect!</p>
+          we’re here to make every moment with your pet pawsitively perfect!"</p>
         <a href="#" class="shop-now">Shop Now<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
             viewBox="0 0 32 32" fill="none">
             <path d="M7.78113 5.46001C8.44112 5.46001 9.62512 5.66401 9.62512 7.28901C9.62512 8.91401 8.45312 9.53901 7.78113
@@ -591,29 +591,27 @@
         <form method="get" class="contact-form">
           <div class="input-group">
             <div>
-              <label for="first-name">First name</label>
-              <input class="name-input" type="text" id="first-name" name="first-name" placeholder="First name" required>
+              <label class="name-first" for="first-name">First name</label>
+              <input class="name-input" type="text" id="first-name" name="first-name" placeholder="First name" required pattern="[A-Za-z]{2,}">
             </div>
             <div>
-              <label for="last-name">Last name</label>
-              <input class="name-input" type="text" id="last-name" name="last-name" placeholder="Last name" required>
+              <label class="name-first" for="last-name">Last name</label>
+              <input class="name-input" type="text" id="last-name" name="last-name" placeholder="Last name" required pattern="[A-Za-z]{2,}" >
             </div>
           </div>
 
-          <label for="email">Email</label>
+          <label class="email-first" for="email">Email</label>
           <input type="email" id="email" name="email" placeholder="you@company.com" required>
 
           <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4"></textarea>
+          <textarea id="message" name="message" rows="4" required minlength="10""></textarea>
 
           <div class="privacy-check">
             <input type="checkbox" id="privacy" required>
             <label for="privacy">You agree to our friendly <a href="#">privacy policy</a>.</label>
           </div>
-
           <button type="submit" class="btn-send">Send message</button>
         </form>
-
         <div class="contact-info">
           <div>
             <h4><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -631,7 +629,7 @@
                   stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
               </svg> Live chat</h4>
             <p>Our friendly team is here to help.</p>
-            <a href="#">Start new chat</a>
+            <strong>Start new chat</strong>
           </div>
           <div>
             <h4><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -643,7 +641,7 @@
                   stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
               </svg> Office</h4>
             <p>Come say hello at our office HQ.</p>
-            <address>123, Yaya Abatan st, Ogba Lagos.</address>
+            <strong>123, Yaya Abatan st, Ogba Lagos.</strong>
           </div>
           <div>
             <h4><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
@@ -811,10 +809,10 @@
   </main>
   <script>
     const menuToggle = document.querySelector('.menu-toggle');
-    const mobileMenu = document.querySelector('.mobile-menu');
+    const mobileMenu = document.querySelector('.desktop-menu');
 
     menuToggle.addEventListener('click', () => {
-      mobileMenu.classList.toggle('active');
+      mobileMenu.classList.toggle('menu-dpn');
     });
   </script>
 
